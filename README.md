@@ -19,7 +19,7 @@ The submission endpoint is public and called from arbitrary websites, so nothing
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     Site["Customer website<br/>widget.v1.js"] -->|"config + lead"| Public["Public API"]
     Owner["Widget owner"] -->|"JWT"| Private["Owner API<br/>widgets, leads, analytics"]
     Public --> Checks["Size limit, validation,<br/>rate limit, honeypot"]
